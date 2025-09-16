@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Snakeee 1v1</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <h1>Snakeee 1v1</h1>
+      <div id="info">Connecting...</div>
+      <div id="scores"></div>
+      <div id="controls">Use arrow keys or WASD to move. Open in two windows to play.</div>
+      <button id="join">Join Game</button>
+    </div>
+    <canvas id="game" width="600" height="600"></canvas>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/client.js"></script>
+  </body>
+</html>
